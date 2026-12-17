@@ -12,6 +12,6 @@ Summaries of the team's meetings, one file per meeting. The originals are in the
 | 10/28 | [Tutor: AI workflow](2026-10-28-tutor-ai-workflow.md) | Success criteria, multi-agent runs, Fusion MCP | – |
 | 11/17 | [Functionality check plan](2026-11-17-functionality-check.md) | Day-by-day build plan; G-code + JSON control; open questions for staff | 4 |
 
-**Gaps:** nothing is written down between 9/22 and 11/17 except the 10/28 tutor session, and nothing after 11/17. The big decisions in that window (move to the Sovol SV08, gimbal → servo tilt, pancake → NEMA 17) are reconstructed in the [design timeline](../docs/design-timeline.md) from the CAD and presentations. Add notes for those if anyone has them.
+**Gaps:** nothing is written down between 9/22 and 11/17 except the 10/28 tutor session, and nothing after 11/17. The big decisions in that window (move to the Sovol SV08, gimbal → servo tilt, pancake → NEMA 17) are reconstructed in the [design timeline](../docs/design-timeline.md) from the CAD, the presentations and the team's recollection. Add notes for those if anyone has them.
 
 New meeting? Copy [TEMPLATE.md](TEMPLATE.md).

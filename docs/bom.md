@@ -42,4 +42,4 @@ Optics bought earlier and carried into the final design:
 |---|---|---|
 | Sep 22 (turntable, tab "Sheet1") | GoBilda lead screws + Open GoRail for height, 2× Yellow Jacket planetary gear motors with encoders, Cytron DC driver, thrust + flanged bearings | Built every axis from scratch |
 | Oct 11 (gimbal, tab "Purchase Sheet/BOM") | NEMA 11 pancake (pan) + TMC2209, GM2804 gimbal motor w/ AS5048A (tilt) + DRV8313, Sonic Hub, 8 mm shaft, shaft clamp | Printer now provides X/Y/Z |
-| Dec (final) | NEMA 17 (pan) on 20T/24T belt + TMC2209, servo (tilt), AS5600 + magnet | See Phase 5–6 in the [timeline](design-timeline.md) |
+| Dec (final) | NEMA 17 (pan) on 20T/24T belt + TMC2209, servo (tilt), AS5600 + magnet | NEMA 11 burned out at ~2 A (rated 0.5 A); gimbal motor couldn't be made to work. See Phase 5–6 in the [timeline](design-timeline.md) |

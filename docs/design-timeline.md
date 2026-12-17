@@ -2,7 +2,7 @@
 
 How the scanner went from a handheld idea to a 5-axis head on a 3D printer. Each phase lists what was designed, the CAD that came out of it, and **why the design changed**. Dates come from the meeting notes, Drive upload dates and the created/modified dates stored inside each SolidWorks file.
 
-> Where the notes don't say why something changed, the entry is marked **_(reason not recorded)_**. Please fill those in.
+> Where the notes don't say why something changed, mark the entry **_(reason not recorded)_** until someone fills it in.
 
 ---
 
@@ -83,7 +83,7 @@ Presented to shop staff on **10/11** with a BOM and mounting zones (M2/M2.5/M3/M
 
 **Changes.**
 - The head now clamps around the printer's extruder/nozzle (`nozzlemount`, `nozzlehat`, `NozzleAssem`, 11/25–29) rather than replacing it. `extruder` is a reference body of the SV08 extruder.
-- **Tilt moved from the gimbal motor to a servo** (`ServoMount`, 11/29 – 12/1). The final BOM lists an MS24 replacement servo and a servo power supply. _(reason not recorded)_
+- **Tilt moved from the gimbal motor to a servo** (`ServoMount`, 11/29 – 12/1). **Why:** the team couldn't get the GM2804 brushless gimbal motor working, so tilt switched to a hobby servo. The final BOM lists an MS24 replacement servo and a servo power supply.
 - `monoblock_revC` (11/29): reworked motor pocket and shaft bore.
 
 ![Phase 5 one-piece housing tests](img/phase5-onepiece.png)
@@ -97,7 +97,7 @@ Presented to shop staff on **10/11** with a BOM and mounting zones (M2/M2.5/M3/M
 ![Phase 6 parts](img/phase6-final.png)
 
 **Changes.**
-- **Pan motor: NEMA 11 pancake → NEMA 17**, on a 20T/24T belt (1.2:1), with `MotorSpacer`, `NemaShaft` and `monoblock_revD` (12/4–5). _(reason not recorded; the 12/7 firmware assumes this setup)_
+- **Pan motor: NEMA 11 pancake → NEMA 17**, on a 20T/24T belt (1.2:1), with `MotorSpacer`, `NemaShaft` and `monoblock_revD` (12/4–5). **Why:** the NEMA 11 pancake (rated 0.5 A) burned out when about 2 A was run through it during testing, so it was replaced with a NEMA 17. The 12/7 firmware assumes this setup.
 - **Encoders on the output shafts:** `encoderstand` + `ENCODERCAP` hold an AS5600 over a diametric magnet (12/1–6). `IMU_cap` (12/4) covers an IMU board.
 - **Electronics housing:** `Electronic Housing`, `Electronic Housing Cap`, `ELECTRONICCAP` (12/3–7) for the ESP32 Feather, drivers and wiring.
 - `NozzleAssem_REV_B` (12/4): sub-assembly of `OnePiece`, `ServoMount`, `encoderstand`, `monoblock_revD`, `extruder`.
