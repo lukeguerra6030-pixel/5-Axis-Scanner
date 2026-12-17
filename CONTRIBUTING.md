@@ -18,11 +18,11 @@ This repo tells the story of how the scanner was designed, so every addition sho
 2. **Log every change** in the change log of the folder's README (date, who, what, why). If it changes the design, also add it to `docs/design-timeline.md` under the right phase.
 3. **New CAD file?** Add a row to `cad/README.md` and a preview image in `cad/previews/`.
 4. **Meeting?** Copy `meeting-notes/TEMPLATE.md` and link it from `meeting-notes/README.md`.
-5. **Work on a branch and open a pull request** so someone else can look before it lands on `main`.
+5. **Push straight to `main`**, but pull first (`git pull --rebase`) so you don't overwrite someone else's work. One change per commit, with a message that says what changed.
 6. **No secrets, no huge files.** No API keys or passwords. Large captures and videos stay on Drive; link them.
 
 ## Using Claude to contribute
 
 Connect your GitHub at claude.ai/connect-github, then pick this repository in Claude Code or a Claude project. Claude reads `CLAUDE.md` in this repo automatically and follows these rules. A good request looks like:
 
-> Add my pan-axis firmware from this zip as `firmware/ME102B_Gimbal_Final/`, update the firmware change log, and open a pull request.
+> Add my pan-axis firmware from this zip as `firmware/ME102B_Gimbal_Final/`, update the firmware change log, and push it to main.
