@@ -19,7 +19,10 @@ This repository is the record of **how the design got there**: every CAD iterati
 | Read the meeting notes (summarised) | [`meeting-notes/`](meeting-notes/README.md) |
 | Open the CAD | [`cad/`](cad/README.md) (index of every part, with previews) |
 | See what was bought | [`docs/bom.md`](docs/bom.md) |
-| Find the original Drive files, earlier repo and firmware | [`reference/`](reference/README.md) |
+| Motor control firmware | [`firmware/`](firmware/README.md) |
+| Camera / laser scanning software | [`software/`](software/README.md) |
+| Add something to this repo (people or Claude) | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| Find the original Drive files and earlier repo | [`reference/`](reference/README.md) |
 
 ## Design evolution at a glance
 
@@ -60,6 +63,8 @@ Controller: Adafruit ESP32 Feather V2 over USB, newline-delimited JSON commands;
 ```
 .
 ├── README.md                 ← you are here
+├── CONTRIBUTING.md           ← how to add work (people and Claude)
+├── CLAUDE.md                 ← rules Claude follows in this repo
 ├── docs/
 │   ├── design-timeline.md    ← every iteration, why it changed
 │   ├── requirements.md       ← what we wanted the scanner to do
@@ -69,6 +74,8 @@ Controller: Adafruit ESP32 Feather V2 over USB, newline-delimited JSON commands;
 │   ├── README.md             ← part index: phase, revision, date, used-in
 │   ├── solidworks/           ← all .SLDPRT / .SLDASM (flat, so references resolve)
 │   └── previews/             ← preview image pulled from each CAD file
+├── firmware/                 ← ESP32 motor control (pan / tilt)
+├── software/                 ← camera + laser scanning, host side
 ├── meeting-notes/            ← one summarised file per meeting
 └── reference/                ← links to Drive folders, earlier repo, firmware
 ```

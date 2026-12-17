@@ -4,3 +4,9 @@
 *.swp
 .DS_Store
 Thumbs.db
+
+# Build / Python output
+__pycache__/
+*.pyc
+build/
+.env
