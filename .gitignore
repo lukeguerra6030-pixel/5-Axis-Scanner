@@ -1,0 +1,6 @@
+# SolidWorks temp / lock files
+~$*
+*.SLDBAK
+*.swp
+.DS_Store
+Thumbs.db
